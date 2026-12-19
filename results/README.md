@@ -1,5 +1,7 @@
 # Simulation results
 
+[简体中文](README.zh-CN.md)
+
 ## Held-out evaluation
 
 The released policy passed **1,198 of 1,200** short simulation trials across 24 scenario types. The two failures were joint-position limit excursions during diagonal walking and lateral disturbance recovery. No falls or non-foot collisions were recorded in this held-out set. Mean planar velocity error was **0.0197 m/s**.
