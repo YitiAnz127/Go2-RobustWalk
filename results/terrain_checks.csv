@@ -1,0 +1,249 @@
+case_id,policy,suite,scenario,evaluation_variant,passed,failure_reasons,planar_velocity_error_mps,yaw_rate_error_rad_s,settled_drift_m,endpoint_error_m,minimum_joint_position_margin_rad,peak_joint_speed_limit_ratio,net_forward_travel_m
+T1-001,Go2-RobustWalk,Slope protocol,20-degree uphill start,Protection off,1,,0.044483,0.0379956,0.0085369,0.3515934,0.0803693,0.6630445,4.5971184
+T1-002,Go2-RobustWalk,Slope protocol,30-degree uphill start,Protection off,0,fall|track|distance|stop,1.4787291,0.2028362,0.8750517,2.362479,0.0738092,0.5738013,-1.381676
+T1-003,Go2-RobustWalk,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,fall|track|distance|stop,0.9954628,0.8492147,0.149685,0.1579455,0.2035712,0.2493675,-0.1448182
+T1-004,Go2-RobustWalk,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,stop,0.156983,0.0590891,0.1602005,1.3451344,0.0517466,0.6887327,3.4556521
+T1-005,Go2-RobustWalk,Slope protocol,20-degree uphill start,Protection off,1,,0.047129,0.0276648,0.0007349,0.3835933,0.0808071,0.6290613,4.4434788
+T1-006,Go2-RobustWalk,Slope protocol,30-degree uphill start,Protection off,0,fall|track|distance|stop,2.0471736,0.1628046,1.7655802,5.4906885,0.0357714,0.717069,-3.8200141
+T1-007,Go2-RobustWalk,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,fall|track|distance|stop,1.120728,0.9270236,0.1597958,0.1604241,0.2224161,0.2306451,-0.1589187
+T1-008,Go2-RobustWalk,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,1,,0.156832,0.0569236,0.0249282,1.2454209,0.1853005,0.688608,3.5545969
+T1-009,Go2-RobustWalk,Slope protocol,20-degree uphill start,Protection off,1,,0.0471044,0.030561,0.0011728,0.4001842,0.0708468,0.6512126,4.4372994
+T1-010,Go2-RobustWalk,Slope protocol,30-degree uphill start,Protection off,0,fall|track|distance|stop,1.9891506,0.32317,1.4321561,3.2696788,0.0635961,0.7327148,-2.2396034
+T1-011,Go2-RobustWalk,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,fall|track|distance|stop,0.942041,0.7828129,0.1696019,0.1997958,0.0895719,0.2399073,-0.1613639
+T1-012,Go2-RobustWalk,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,1,,0.1604144,0.0624453,0.0157202,1.259084,0.114103,0.6605375,3.5410906
+T1-013,Go2-RobustWalk,Slope protocol,20-degree uphill start,Protection off,1,,0.0438793,0.034804,0.0083426,0.3180323,0.0611829,0.6721976,4.6192111
+T1-014,Go2-RobustWalk,Slope protocol,30-degree uphill start,Protection off,0,fall|track|distance|stop,1.2852002,0.1325366,0.859839,3.7265257,0.1096597,0.6543568,-1.9037276
+T1-015,Go2-RobustWalk,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,track|distance,0.3698595,0.0839583,0.0231897,3.2270713,0.0609203,0.9640374,1.6510002
+T1-016,Go2-RobustWalk,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,stop,0.1468148,0.0482511,0.1344055,1.277895,0.08007,0.6950064,3.5235897
+T1-017,Go2-RobustWalk,Slope protocol,20-degree uphill start,Protection off,1,,0.049768,0.0291801,0.006737,0.2509894,0.1187394,0.6697848,4.5705135
+T1-018,Go2-RobustWalk,Slope protocol,30-degree uphill start,Protection off,0,fall|track|distance|stop,1.0309428,1.0190956,0.1653104,0.1702897,0.1968765,0.2462031,-0.1621258
+T1-019,Go2-RobustWalk,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,fall|track|distance|stop,1.0796451,0.9526004,0.1536176,0.154277,0.212152,0.246218,-0.1513596
+T1-020,Go2-RobustWalk,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,stop,0.1368222,0.0531153,0.1315765,1.2269172,0.0800291,0.6863797,3.5754393
+T1-021,Go2-RobustWalk,Slope protocol,20-degree uphill start,Protection off,1,,0.0480004,0.0282737,0.0027965,0.3286794,0.1428089,0.6544838,4.5647246
+T1-022,Go2-RobustWalk,Slope protocol,30-degree uphill start,Protection off,0,fall|track|distance|stop,1.0617595,0.7310989,0.1554831,0.1604518,0.2222847,0.2401625,-0.1538587
+T1-023,Go2-RobustWalk,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,fall|track|stop,0.2044815,0.2145273,0.1558791,0.1556131,0.2316963,0.2401368,-0.1551444
+T1-024,Go2-RobustWalk,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,stop,0.1471154,0.0569773,0.1451302,1.2928726,0.0880244,0.6621724,3.5071278
+T1-025,Go2-RobustWalk,Slope protocol,20-degree uphill start,Protection off,1,,0.0463569,0.0344978,0.0065313,0.3377767,0.1357502,0.6385454,4.543974
+T1-026,Go2-RobustWalk,Slope protocol,30-degree uphill start,Protection off,0,fall|track|distance|stop,1.034111,0.6717054,0.1502958,0.1551296,0.2218138,0.2390486,-0.1481203
+T1-027,Go2-RobustWalk,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,fall|track|distance|stop,1.0288552,0.6372037,0.1526818,0.1609852,0.2224924,0.2390603,-0.1502686
+T1-028,Go2-RobustWalk,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,stop,0.1344093,0.0544382,0.1654546,1.2154355,0.0878113,0.6667553,3.5849363
+T1-029,Go2-RobustWalk,Slope protocol,20-degree uphill start,Protection off,1,,0.0507247,0.0301276,0.0063176,0.3166155,0.1041291,0.6120673,4.5431485
+T1-030,Go2-RobustWalk,Slope protocol,30-degree uphill start,Protection off,0,fall|track|distance|stop,0.904985,0.6906108,0.1573701,0.1942664,0.1132034,0.225016,-0.1455414
+T1-031,Go2-RobustWalk,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,fall|track|distance|stop,0.9265454,0.7775517,0.1621423,0.1983716,0.1050673,0.225028,-0.1466661
+T1-032,Go2-RobustWalk,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,stop,0.1367473,0.0474614,0.129968,1.2069906,0.1060417,0.6574542,3.5936526
+T1-001,Go2-RobustWalk,Slope protocol,20-degree uphill start,Protection on,1,,0.0446011,0.0377838,0.0081283,0.3479724,0.0967566,0.663182,4.5981726
+T1-002,Go2-RobustWalk,Slope protocol,30-degree uphill start,Protection on,0,fall|track|distance|stop,1.619914,0.1827494,1.0752306,4.7477217,0.1038056,0.6855661,-2.9393507
+T1-003,Go2-RobustWalk,Slope protocol,"30-degree uphill start, higher friction",Protection on,0,fall|track|distance|stop,0.9954628,0.8492147,0.149685,0.1579455,0.2035712,0.2493675,-0.1448182
+T1-004,Go2-RobustWalk,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection on,0,stop,0.1601971,0.0611617,0.1528903,1.3773508,0.0989696,0.6880685,3.4254806
+T1-005,Go2-RobustWalk,Slope protocol,20-degree uphill start,Protection on,1,,0.0474549,0.0278225,0.0007367,0.3853331,0.0995123,0.6290613,4.4422102
+T1-006,Go2-RobustWalk,Slope protocol,30-degree uphill start,Protection on,0,fall|track|distance|stop,1.9848846,0.1529932,1.7217127,6.4631427,0.17824,0.6496647,-4.4627428
+T1-007,Go2-RobustWalk,Slope protocol,"30-degree uphill start, higher friction",Protection on,0,fall|track|distance|stop,1.120728,0.9270236,0.1597958,0.1604241,0.2224161,0.2306451,-0.1589187
+T1-008,Go2-RobustWalk,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection on,0,track,0.1693623,0.055384,0.0552425,1.3792655,0.1739648,0.6976346,3.4207549
+T1-009,Go2-RobustWalk,Slope protocol,20-degree uphill start,Protection on,1,,0.0475105,0.0305906,0.0011967,0.4039346,0.1058499,0.6512126,4.434278
+T1-010,Go2-RobustWalk,Slope protocol,30-degree uphill start,Protection on,0,fall|track|distance|stop,2.0070742,0.1777328,1.6717884,5.4715503,0.1909885,0.7372057,-3.7943151
+T1-011,Go2-RobustWalk,Slope protocol,"30-degree uphill start, higher friction",Protection on,0,fall|track|distance|stop,0.9421076,0.7834667,0.1696076,0.1998016,0.0994307,0.2399073,-0.1613697
+T1-012,Go2-RobustWalk,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection on,0,track|distance,0.1876745,0.0618942,0.0143404,1.4567947,0.1161434,0.662715,3.3432063
+T1-013,Go2-RobustWalk,Slope protocol,20-degree uphill start,Protection on,1,,0.0435344,0.0342707,0.008907,0.3106072,0.1039184,0.6721976,4.6099825
+T1-014,Go2-RobustWalk,Slope protocol,30-degree uphill start,Protection on,0,fall|track|distance|stop,1.218724,0.107123,0.7275474,3.2499153,0.1649309,0.6543568,-1.5843392
+T1-015,Go2-RobustWalk,Slope protocol,"30-degree uphill start, higher friction",Protection on,0,track|distance,0.4559834,0.0849068,0.0353314,3.7896582,0.1041289,0.7295481,1.0338525
+T1-016,Go2-RobustWalk,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection on,0,stop,0.1632098,0.0488647,0.0724476,1.2955718,0.1159882,0.6856481,3.5044652
+T1-017,Go2-RobustWalk,Slope protocol,20-degree uphill start,Protection on,1,,0.049768,0.0291801,0.0073698,0.2513303,0.1187394,0.6697848,4.5696046
+T1-018,Go2-RobustWalk,Slope protocol,30-degree uphill start,Protection on,0,fall|track|distance|stop,1.0309428,1.0190956,0.1653104,0.1702897,0.1968765,0.2462031,-0.1621258
+T1-019,Go2-RobustWalk,Slope protocol,"30-degree uphill start, higher friction",Protection on,0,fall|track|distance|stop,1.0796451,0.9526004,0.1536176,0.154277,0.212152,0.246218,-0.1513596
+T1-020,Go2-RobustWalk,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection on,0,stop,0.1368222,0.0531153,0.1087962,1.2136575,0.1311394,0.6863797,3.5885855
+T1-021,Go2-RobustWalk,Slope protocol,20-degree uphill start,Protection on,1,,0.0480004,0.0282737,0.0039757,0.3292225,0.1428089,0.6544838,4.563808
+T1-022,Go2-RobustWalk,Slope protocol,30-degree uphill start,Protection on,0,fall|track|distance|stop,1.0617595,0.7310989,0.1554831,0.1604518,0.2222847,0.2401625,-0.1538587
+T1-023,Go2-RobustWalk,Slope protocol,"30-degree uphill start, higher friction",Protection on,0,fall|track|stop,0.2044815,0.2145273,0.1558791,0.1556131,0.2316963,0.2401368,-0.1551444
+T1-024,Go2-RobustWalk,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection on,0,stop,0.1525929,0.0574563,0.1386454,1.3418636,0.1148535,0.667156,3.4581365
+T1-025,Go2-RobustWalk,Slope protocol,20-degree uphill start,Protection on,1,,0.0463569,0.0344978,0.0068232,0.33722,0.1357502,0.6385454,4.5442567
+T1-026,Go2-RobustWalk,Slope protocol,30-degree uphill start,Protection on,0,fall|track|distance|stop,1.034111,0.6717054,0.1502958,0.1551296,0.2218138,0.2390486,-0.1481203
+T1-027,Go2-RobustWalk,Slope protocol,"30-degree uphill start, higher friction",Protection on,0,fall|track|distance|stop,1.0288552,0.6372037,0.1526818,0.1609852,0.2224924,0.2390603,-0.1502686
+T1-028,Go2-RobustWalk,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection on,0,stop,0.1373496,0.0541368,0.1593622,1.2400513,0.1286589,0.6542326,3.5600951
+T1-029,Go2-RobustWalk,Slope protocol,20-degree uphill start,Protection on,1,,0.0511659,0.0306603,0.0060814,0.320793,0.1107134,0.6106481,4.5431638
+T1-030,Go2-RobustWalk,Slope protocol,30-degree uphill start,Protection on,0,fall|track|distance|stop,0.9050074,0.6909698,0.1573715,0.1942679,0.1170829,0.225016,-0.1455429
+T1-031,Go2-RobustWalk,Slope protocol,"30-degree uphill start, higher friction",Protection on,0,fall|track|distance|stop,0.9265726,0.7779933,0.1621446,0.198374,0.1115209,0.225028,-0.1466687
+T1-032,Go2-RobustWalk,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection on,0,stop,0.1388033,0.0486277,0.1441809,1.2276074,0.1082069,0.6574542,3.573321
+T1-001,RoboGauge 137k,Slope protocol,20-degree uphill start,Protection off,1,,0.0799008,0.0502643,0.0073945,0.9386495,0.0887843,0.9741364,4.0502469
+T1-002,RoboGauge 137k,Slope protocol,30-degree uphill start,Protection off,0,limit|collision|track|distance|stop,1.774121,0.2164066,1.2817897,17.0186657,-0.1160973,1.2069479,-12.2164342
+T1-003,RoboGauge 137k,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,limit|track|distance,0.2104923,0.0805427,0.0029452,2.0645944,-0.0650369,0.9709425,2.8283768
+T1-004,RoboGauge 137k,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,limit,0.1517902,0.0584774,0.0008716,1.2121745,-0.0945245,0.9707532,3.6522025
+T1-005,RoboGauge 137k,Slope protocol,20-degree uphill start,Protection off,0,limit,0.1225759,0.052053,0.0058018,1.4714629,-0.0808733,0.9363187,3.5745042
+T1-006,RoboGauge 137k,Slope protocol,30-degree uphill start,Protection off,0,fall|limit|collision|track|stop,0.2600285,0.0755616,0.2009114,0.2006627,-0.101373,0.9839337,-0.2006622
+T1-007,RoboGauge 137k,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,limit|track|distance,0.201072,0.0768986,0.01209,2.0668489,-0.077558,1.0044327,2.7904591
+T1-008,RoboGauge 137k,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,limit|track|distance|stop,0.1754225,0.0649825,0.0888618,1.6285135,-0.0926961,0.9685106,3.2816766
+T1-009,RoboGauge 137k,Slope protocol,20-degree uphill start,Protection off,0,limit,0.1043857,0.0471887,0.0027765,1.0627001,-0.1037273,0.987126,3.8769034
+T1-010,RoboGauge 137k,Slope protocol,30-degree uphill start,Protection off,0,fall|limit|collision|track|distance|stop,1.2526119,0.132196,0.4673228,0.6868621,-0.0963967,1.0494569,-0.4867597
+T1-011,RoboGauge 137k,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,limit|distance,0.1595299,0.0540132,0.0444526,1.5527219,-0.044631,0.9765028,3.2595713
+T1-012,RoboGauge 137k,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,limit,0.1679549,0.0547656,0.035805,1.3190781,-0.0863502,0.9704527,3.4908476
+T1-013,RoboGauge 137k,Slope protocol,20-degree uphill start,Protection off,1,,0.066719,0.0380119,0.0022848,0.8819735,0.1587305,0.9299858,4.2585647
+T1-014,RoboGauge 137k,Slope protocol,30-degree uphill start,Protection off,0,limit|track|distance|stop,1.0669799,0.1165221,0.3007963,9.3616949,-0.1026005,1.06069,-4.5183416
+T1-015,RoboGauge 137k,Slope protocol,"30-degree uphill start, higher friction",Protection off,1,,0.1340808,0.0468395,0.0199772,1.185511,0.0277859,0.9984022,3.6164776
+T1-016,RoboGauge 137k,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,limit,0.1258226,0.041405,0.0032806,1.0150201,-0.0166911,0.9701171,3.8388666
+T1-017,RoboGauge 137k,Slope protocol,20-degree uphill start,Protection off,0,limit,0.0929084,0.0521937,0.0084702,1.1682068,-0.0056206,0.9586107,3.9269655
+T1-018,RoboGauge 137k,Slope protocol,30-degree uphill start,Protection off,0,limit|track|distance|stop,0.293782,0.0982241,0.0720837,2.7016746,-0.1027944,1.0523709,2.1499833
+T1-019,RoboGauge 137k,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,limit|track|distance,0.2048667,0.0859434,0.050501,2.1986175,-0.120352,1.0672038,2.739439
+T1-020,RoboGauge 137k,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,limit,0.170414,0.070187,0.0596851,1.5813439,-0.0912615,0.9677032,3.3752506
+T1-021,RoboGauge 137k,Slope protocol,20-degree uphill start,Protection off,1,,0.1041375,0.0437091,0.018174,1.1108709,0.0272682,0.9534983,3.8817355
+T1-022,RoboGauge 137k,Slope protocol,30-degree uphill start,Protection off,0,track|distance,0.1732566,0.0516313,0.0299105,1.5908503,0.0773274,0.9763802,3.2298709
+T1-023,RoboGauge 137k,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,limit|track|distance,0.2150348,0.0775124,0.0316237,2.1888262,-0.11468,1.0016873,2.6581251
+T1-024,RoboGauge 137k,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,limit|track|distance,0.1725904,0.0608473,0.0303635,1.5174096,-0.0680242,0.9697666,3.36287
+T1-025,RoboGauge 137k,Slope protocol,20-degree uphill start,Protection off,1,,0.1056258,0.0469222,0.0098684,1.2506936,0.0408068,0.9622261,3.830083
+T1-026,RoboGauge 137k,Slope protocol,30-degree uphill start,Protection off,0,limit|track|distance,0.2268477,0.0728569,0.0533468,2.342991,-0.1114752,1.0140676,2.5253296
+T1-027,RoboGauge 137k,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,limit|track|distance,0.1898725,0.0612211,0.0122593,1.9133608,-0.0869745,1.0142839,2.9300434
+T1-028,RoboGauge 137k,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,limit,0.1605577,0.0551829,0.0387565,1.4601556,-0.0344167,0.9684462,3.4545484
+T1-029,RoboGauge 137k,Slope protocol,20-degree uphill start,Protection off,1,,0.0971978,0.0427659,0.001181,1.1007286,0.0389321,0.954775,3.9595975
+T1-030,RoboGauge 137k,Slope protocol,30-degree uphill start,Protection off,0,limit|track|distance,0.2178458,0.0669631,0.0502603,2.3713172,-0.111417,0.9997724,2.5616117
+T1-031,RoboGauge 137k,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,limit|track|distance,0.1860839,0.0596598,0.0068967,1.8245821,-0.1093291,1.0058563,3.0299364
+T1-032,RoboGauge 137k,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,limit,0.1692664,0.0522353,0.0077546,1.4108201,-0.0696433,0.9695505,3.4744404
+T1-001,RoboGauge RobotLab v4.2,Slope protocol,20-degree uphill start,Protection off,1,,0.1165524,0.022626,0.0036098,0.8749316,0.1632358,0.9579762,3.9714721
+T1-002,RoboGauge RobotLab v4.2,Slope protocol,30-degree uphill start,Protection off,0,limit|track|distance|stop,0.9920054,0.1621477,0.4933969,9.2542167,-0.1235676,1.1045847,-4.4086968
+T1-003,RoboGauge RobotLab v4.2,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,track|distance,0.2258892,0.0513128,0.000844,1.8210864,0.0367475,0.9744469,3.1310684
+T1-004,RoboGauge RobotLab v4.2,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,fall|limit|track|distance|stop,0.1969187,0.0987645,0.1818965,0.7688495,-0.1208798,1.0288494,1.8476825
+T1-005,RoboGauge RobotLab v4.2,Slope protocol,20-degree uphill start,Protection off,1,,0.1567806,0.0257463,0.0077548,1.2493524,0.1298805,0.9636245,3.562047
+T1-006,RoboGauge RobotLab v4.2,Slope protocol,30-degree uphill start,Protection off,0,fall|limit|collision|track|distance|stop,1.7531163,0.1700632,1.2942117,4.0519192,-0.1127749,1.1381246,-2.6276594
+T1-007,RoboGauge RobotLab v4.2,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,limit|track|distance,0.2375474,0.0640606,0.0300027,2.0508105,-0.0205146,0.9775488,2.911329
+T1-008,RoboGauge RobotLab v4.2,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,limit|track|distance,0.1909457,0.0655961,0.0016421,1.559538,-0.0362176,0.9747563,3.3481749
+T1-009,RoboGauge RobotLab v4.2,Slope protocol,20-degree uphill start,Protection off,0,limit,0.1231168,0.0380097,0.0023259,1.0532633,-0.0541255,0.9700291,3.8127882
+T1-010,RoboGauge RobotLab v4.2,Slope protocol,30-degree uphill start,Protection off,0,fall|limit|collision|track|distance|stop,1.5880232,0.1829184,0.8141591,1.6948872,-0.1003896,1.0720987,-1.0863557
+T1-011,RoboGauge RobotLab v4.2,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,track|distance,0.1908672,0.0530563,0.0028612,1.7123199,0.099108,0.9757565,3.3491077
+T1-012,RoboGauge RobotLab v4.2,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,limit,0.1696448,0.0725573,0.0221147,1.4398977,-0.0461728,0.9811295,3.5442395
+T1-013,RoboGauge RobotLab v4.2,Slope protocol,20-degree uphill start,Protection off,1,,0.0917874,0.03636,0.0061934,0.5857665,0.2223825,0.9547563,4.222368
+T1-014,RoboGauge RobotLab v4.2,Slope protocol,30-degree uphill start,Protection off,0,limit|track|distance|stop,0.841114,0.1281089,0.1756624,7.1675278,-0.1176989,1.1681827,-2.3075324
+T1-015,RoboGauge RobotLab v4.2,Slope protocol,"30-degree uphill start, higher friction",Protection off,1,,0.1470724,0.0561456,0.0048542,1.1863984,0.0774234,0.9791847,3.794689
+T1-016,RoboGauge RobotLab v4.2,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,fall|distance|stop,0.1890683,0.1059714,0.1926263,0.6090117,0.0849951,0.969908,1.6421168
+T1-017,RoboGauge RobotLab v4.2,Slope protocol,20-degree uphill start,Protection off,0,limit,0.1172062,0.0283753,0.0029763,0.7955413,-0.0131292,0.9694322,4.0049501
+T1-018,RoboGauge RobotLab v4.2,Slope protocol,30-degree uphill start,Protection off,0,limit|track|distance,0.2636685,0.0781775,0.0101074,2.3354657,-0.064104,0.9762108,2.7030689
+T1-019,RoboGauge RobotLab v4.2,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,track|distance,0.2348628,0.0594855,0.003211,1.8835295,0.0561934,0.9711514,3.0767536
+T1-020,RoboGauge RobotLab v4.2,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,limit|track|distance,0.1921295,0.0678366,0.0035682,1.4615991,-0.0541852,0.9793612,3.4106748
+T1-021,RoboGauge RobotLab v4.2,Slope protocol,20-degree uphill start,Protection off,1,,0.1383264,0.0246647,0.013453,0.9830067,0.0042951,0.9658146,3.8200465
+T1-022,RoboGauge RobotLab v4.2,Slope protocol,30-degree uphill start,Protection off,0,limit|track|distance,0.2191862,0.0591238,0.0120406,1.8686319,-0.0058021,0.9748049,3.1100763
+T1-023,RoboGauge RobotLab v4.2,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,limit|track|distance,0.2293145,0.0524768,0.0233446,1.9806487,-0.0154072,0.9787695,2.9769027
+T1-024,RoboGauge RobotLab v4.2,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,fall|limit|track|distance|stop,0.2193587,0.0672362,0.1091257,0.962231,-0.0575956,0.9775044,1.8534685
+T1-025,RoboGauge RobotLab v4.2,Slope protocol,20-degree uphill start,Protection off,1,,0.1300912,0.0231004,0.0086635,0.9648209,0.019098,0.9646905,3.8406216
+T1-026,RoboGauge RobotLab v4.2,Slope protocol,30-degree uphill start,Protection off,0,track|distance,0.2653835,0.0617126,0.0015411,2.0802338,0.0071744,0.9748684,2.7905903
+T1-027,RoboGauge RobotLab v4.2,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,track|distance,0.2249969,0.0558547,0.0068653,1.9071218,0.0012678,0.9756635,3.0531369
+T1-028,RoboGauge RobotLab v4.2,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,track|distance,0.2172327,0.0939533,0.0200976,1.9258891,0.0263625,0.9781209,3.0600927
+T1-029,RoboGauge RobotLab v4.2,Slope protocol,20-degree uphill start,Protection off,1,,0.1100812,0.0304082,0.0083479,0.7552623,0.0227467,0.9644919,4.0460003
+T1-030,RoboGauge RobotLab v4.2,Slope protocol,30-degree uphill start,Protection off,0,limit|track|distance,0.2428192,0.0533515,0.000987,1.9628054,-0.0013991,0.9834975,2.9358604
+T1-031,RoboGauge RobotLab v4.2,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,track|distance,0.2270824,0.0470772,0.0188255,1.830607,0.0215572,0.9793199,3.0977617
+T1-032,RoboGauge RobotLab v4.2,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,1,,0.1736225,0.0545761,0.0019452,1.3108335,0.0165724,0.9799221,3.5658985
+T1-001,LoComposition,Slope protocol,20-degree uphill start,Protection off,0,limit|track|distance|stop,0.3697011,0.1128515,0.0936517,3.3391428,-0.0324641,0.7424842,1.5167139
+T1-002,LoComposition,Slope protocol,30-degree uphill start,Protection off,0,limit|track|distance,0.7077782,0.0689473,0.0023837,6.2463036,-0.0966774,0.9919769,-1.4430892
+T1-003,LoComposition,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,limit|track|distance|stop,0.6434739,0.0497373,0.1895305,6.0469238,-0.1078985,1.0599559,-1.2453628
+T1-004,LoComposition,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,track|distance,0.5114821,0.0319989,0.0177323,3.8730645,0.5274572,0.599699,0.9269735
+T1-005,LoComposition,Slope protocol,20-degree uphill start,Protection off,0,limit|track|distance|stop,0.6156545,0.045583,0.0469385,5.1574296,-0.0402931,0.702349,-0.3574291
+T1-006,LoComposition,Slope protocol,30-degree uphill start,Protection off,0,limit|track|distance|stop,3.0034855,0.2146468,4.1071211,32.4668067,-0.1028028,0.9984398,-27.6006141
+T1-007,LoComposition,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,fall|limit|collision|track|distance|stop,1.3688337,1.3078787,0.6202008,0.7835413,-0.058357,1.0461879,-0.5864775
+T1-008,LoComposition,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,track|distance,0.5181081,0.0311882,0.0034818,3.8865535,0.6115704,0.5594038,0.91354
+T1-009,LoComposition,Slope protocol,20-degree uphill start,Protection off,0,limit|track|distance|stop,0.6388626,0.099766,0.1082332,5.3887849,-0.0507138,0.8201161,-0.5864759
+T1-010,LoComposition,Slope protocol,30-degree uphill start,Protection off,0,limit|track|distance|stop,2.581163,0.1138338,3.1920917,27.2595368,-0.0466598,0.654335,-22.3459566
+T1-011,LoComposition,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,limit|track|distance|stop,0.6909424,0.084773,0.1857908,6.2409977,-0.0600604,0.983314,-1.4254956
+T1-012,LoComposition,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,track|distance,0.5136037,0.0324896,0.0035971,3.8454635,0.509731,0.5178109,0.9555541
+T1-013,LoComposition,Slope protocol,20-degree uphill start,Protection off,0,limit|track|distance,0.3115955,0.1212531,0.039301,2.7804269,-0.0272829,0.9056779,2.081478
+T1-014,LoComposition,Slope protocol,30-degree uphill start,Protection off,0,limit|track|distance,0.7428539,0.0700004,0.0019607,6.3603114,-0.0906771,0.9122839,-1.5491481
+T1-015,LoComposition,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,limit|track|distance,0.6105368,0.0903803,0.0018813,5.0502228,-0.0520847,0.8861004,-0.2500862
+T1-016,LoComposition,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,track|distance,0.5127972,0.0445111,0.0089372,3.9174951,0.5132988,0.5288722,0.8825743
+T1-017,LoComposition,Slope protocol,20-degree uphill start,Protection off,0,track|distance|stop,0.4134208,0.0914902,0.0731551,3.5475176,0.038052,0.6781336,1.2956432
+T1-018,LoComposition,Slope protocol,30-degree uphill start,Protection off,0,limit|track|distance|stop,0.670636,0.0417417,0.1247861,6.4074715,-0.125914,1.0843305,-1.6026899
+T1-019,LoComposition,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,limit|track|distance|stop,0.6515887,0.0585302,0.1995563,6.2704992,-0.120436,1.0722676,-1.4653962
+T1-020,LoComposition,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,track|distance,0.5145128,0.0304807,0.0094196,3.8619494,0.5625492,0.5699936,0.9381062
+T1-021,LoComposition,Slope protocol,20-degree uphill start,Protection off,0,track|distance,0.5183334,0.1006476,0.0249354,4.1701593,0.1133645,0.6579331,0.6376294
+T1-022,LoComposition,Slope protocol,30-degree uphill start,Protection off,0,fall|limit|collision|track|distance|stop,1.5767555,0.4649152,0.5263603,0.5602786,-0.0838033,0.8574756,-0.4489232
+T1-023,LoComposition,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,fall|limit|collision|track|distance|stop,1.6448671,3.2992835,0.7038896,1.3642636,-0.0963695,1.0714212,-0.9062559
+T1-024,LoComposition,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,track|distance|stop,0.5205106,0.0247871,0.0603106,3.9712064,0.6118343,0.5417635,0.8287987
+T1-025,LoComposition,Slope protocol,20-degree uphill start,Protection off,0,track|distance|stop,0.4031015,0.0983279,0.0677992,3.4839692,0.0430338,0.7992339,1.3534679
+T1-026,LoComposition,Slope protocol,30-degree uphill start,Protection off,0,fall|limit|collision|track|distance|stop,1.4195641,5.140704,0.8052821,1.3209992,-0.0802863,1.0438091,-0.8987978
+T1-027,LoComposition,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,fall|limit|collision|track|distance|stop,1.6137205,0.2671572,0.4649878,0.4814031,-0.0595023,0.6733826,-0.4165203
+T1-028,LoComposition,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,track|distance,0.5064238,0.0302148,0.0530268,3.9534861,0.5340764,0.5629776,0.8466148
+T1-029,LoComposition,Slope protocol,20-degree uphill start,Protection off,0,track|distance|stop,0.3717462,0.1030393,0.0673105,3.2402501,0.0033538,0.6570618,1.6049656
+T1-030,LoComposition,Slope protocol,30-degree uphill start,Protection off,0,fall|limit|collision|track|distance|stop,1.2925768,1.1345672,0.5049852,0.6246883,-0.1127328,0.9588863,-0.4804778
+T1-031,LoComposition,Slope protocol,"30-degree uphill start, higher friction",Protection off,0,fall|limit|collision|track|distance|stop,1.2893492,0.8572628,0.6310285,0.9938151,-0.0729861,0.9948097,-0.6710601
+T1-032,LoComposition,Slope protocol,"Level approach to 30-degree ramp, higher friction",Protection off,0,track|distance,0.5118078,0.0243239,0.003786,3.908053,0.5619976,0.5773025,0.8919499
+T2-001,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection off,0,fall|collision|stop,0.1244817,0.133908,0.4784102,0.104077,0.0657364,0.5648641,0.941627
+T2-002,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection off,0,fall|collision|stop,0.1814782,0.2145508,0.3878312,0.1909051,0.3589938,0.5961659,0.9757952
+T2-003,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection off,0,fall|collision|stop,0.1196701,0.1637103,0.4815796,0.0911577,0.1208535,0.5393057,0.9409786
+T2-004,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection off,0,fall|collision|stop,0.0871786,0.0986179,0.5084351,0.0716746,0.3099699,0.7434465,0.9712245
+T2-005,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection off,0,fall|collision|stop,0.1808852,0.2391014,0.3759949,0.1957167,0.3297964,0.6376536,0.9650473
+T2-006,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection off,0,fall|collision|stop,0.0779758,0.1493886,0.5198791,0.0517733,0.3016473,0.59396,0.9765591
+T2-007,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection off,0,fall|collision|stop,0.1708218,0.2275109,0.4058334,0.1770127,0.3283759,0.6430246,0.9776523
+T2-008,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection off,0,fall|collision|stop,0.149334,0.1618363,0.4373325,0.1492282,0.2937407,0.701623,0.9842022
+T2-009,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection off,0,fall|collision|stop,0.097211,0.1067939,0.5025855,0.0625878,0.2152866,0.610942,0.9538356
+T2-010,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection off,0,fall|collision|stop,0.068978,0.122114,0.5353253,0.0358714,0.3986676,0.6618914,0.9616332
+T2-011,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection off,0,fall|collision|track|stop,0.1853494,0.2592221,0.3792291,0.2040416,0.3422467,0.6846998,0.9649597
+T2-012,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection off,0,fall|collision|stop,0.0639364,0.1323775,0.5386701,0.0386157,0.2481834,0.5334476,0.9958348
+T2-001,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection on,0,fall|collision|stop,0.1349326,0.1295455,0.4648,0.1194232,0.1047441,0.5600835,0.9397663
+T2-002,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection on,0,fall|collision|stop,0.1814782,0.2145508,0.3878312,0.1909051,0.3589938,0.5961659,0.9757952
+T2-003,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection on,0,fall|collision|stop,0.11916,0.1638267,0.4821417,0.0906663,0.1247388,0.5400336,0.9414856
+T2-004,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection on,0,fall|collision|stop,0.0872927,0.09802,0.5082992,0.0717773,0.3105096,0.7434465,0.971091
+T2-005,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection on,0,fall|collision|track|stop,0.181962,0.2483261,0.3746932,0.1970512,0.3068409,0.6377207,0.9637341
+T2-006,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection on,0,fall|collision|stop,0.0779758,0.1493886,0.5198791,0.0517733,0.3016473,0.59396,0.9765591
+T2-007,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection on,0,fall|collision|stop,0.1708119,0.2280158,0.4059049,0.1769041,0.3402208,0.6448888,0.9777353
+T2-008,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection on,0,fall|collision|stop,0.1492962,0.1624185,0.4373396,0.1491843,0.3190788,0.6958029,0.9842188
+T2-009,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection on,0,fall|collision|stop,0.097211,0.1067939,0.5025855,0.0625878,0.2152866,0.610942,0.9538356
+T2-010,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection on,0,fall|collision|stop,0.068978,0.122114,0.5353253,0.0358714,0.3986676,0.6618914,0.9616332
+T2-011,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection on,0,fall|collision|track|stop,0.1853494,0.2592221,0.3792291,0.2040416,0.3422467,0.6846998,0.9649597
+T2-012,Go2-RobustWalk,Stair protection,10 cm stair risers,Protection on,0,fall|collision|stop,0.0639364,0.1323775,0.5386701,0.0386157,0.2481834,0.5334476,0.9958348
+T2-001,LoComposition,Stair protection,10 cm stair risers,Protection off,0,limit,0.1391065,0.061527,0.0122067,0.8290371,-0.0223562,0.9916277,3.9736031
+T2-002,LoComposition,Stair protection,10 cm stair risers,Protection off,0,limit,0.1604991,0.0680346,0.0036355,1.1043785,-0.0320326,0.9949689,3.6957278
+T2-003,LoComposition,Stair protection,10 cm stair risers,Protection off,0,limit,0.1160961,0.06029,0.0049749,0.8304272,-0.0365493,0.9820206,4.0968435
+T2-004,LoComposition,Stair protection,10 cm stair risers,Protection off,1,,0.1634937,0.0659342,0.0052185,1.3004431,0.0042785,0.9832464,3.6405945
+T2-005,LoComposition,Stair protection,10 cm stair risers,Protection off,0,limit,0.1305654,0.0567699,0.0032712,0.8026397,-0.0353013,0.988586,4.038088
+T2-006,LoComposition,Stair protection,10 cm stair risers,Protection off,0,limit,0.1306169,0.0586514,0.0065636,0.7603393,-0.0295615,0.9893614,4.0502586
+T2-007,LoComposition,Stair protection,10 cm stair risers,Protection off,0,limit,0.1417387,0.051319,0.0016643,0.97896,-0.0360713,0.9901972,3.828948
+T2-008,LoComposition,Stair protection,10 cm stair risers,Protection off,1,,0.1408379,0.0569532,0.0063546,0.9681505,0.016098,0.9879802,3.8322527
+T2-009,LoComposition,Stair protection,10 cm stair risers,Protection off,0,limit,0.1216872,0.0551738,0.0046063,0.8047699,-0.0372709,0.9874194,4.0441142
+T2-010,LoComposition,Stair protection,10 cm stair risers,Protection off,0,limit,0.1093019,0.0623538,0.0047353,0.833993,-0.0452996,0.9786279,4.206598
+T2-011,LoComposition,Stair protection,10 cm stair risers,Protection off,0,limit,0.1263014,0.0535143,0.0007798,0.7868155,-0.0344762,0.984159,4.0366121
+T2-012,LoComposition,Stair protection,10 cm stair risers,Protection off,1,,0.1643105,0.0695985,0.0037296,1.0972209,0.0037628,0.9796888,3.7060356
+T2-001,LoComposition,Stair protection,10 cm stair risers,Protection on,1,,0.146416,0.0596104,0.0086694,0.8840411,0.0873304,0.9449194,3.9190481
+T2-002,LoComposition,Stair protection,10 cm stair risers,Protection on,0,track,0.1726216,0.0669386,0.0162935,1.2137271,0.0948382,0.960348,3.5862734
+T2-003,LoComposition,Stair protection,10 cm stair risers,Protection on,1,,0.122975,0.0579954,0.0068301,0.8201755,0.08902,0.9579954,4.0473504
+T2-004,LoComposition,Stair protection,10 cm stair risers,Protection on,0,track|distance,0.1856514,0.0601674,0.0135433,1.3780874,0.1073807,0.9560265,3.4709897
+T2-005,LoComposition,Stair protection,10 cm stair risers,Protection on,1,,0.1306874,0.0551257,0.0040577,0.8394611,0.0775608,0.9524359,4.0308249
+T2-006,LoComposition,Stair protection,10 cm stair risers,Protection on,1,,0.1429197,0.0574385,0.0021296,0.8798285,0.0920916,0.9615148,3.9347009
+T2-007,LoComposition,Stair protection,10 cm stair risers,Protection on,1,,0.1460389,0.0502669,0.0028503,0.9887007,0.0938556,0.960285,3.8140565
+T2-008,LoComposition,Stair protection,10 cm stair risers,Protection on,1,,0.1451702,0.0560108,0.0029778,0.9916477,0.1020947,0.9399501,3.8104078
+T2-009,LoComposition,Stair protection,10 cm stair risers,Protection on,1,,0.1278459,0.0559581,0.0032757,0.8189068,0.0849371,0.9552596,4.0067921
+T2-010,LoComposition,Stair protection,10 cm stair risers,Protection on,1,,0.1166557,0.0624489,0.0130779,0.8175032,0.0733802,0.962436,4.1092951
+T2-011,LoComposition,Stair protection,10 cm stair risers,Protection on,1,,0.1337387,0.0534398,0.0071227,0.8311202,0.0779328,0.9588544,3.9780241
+T2-012,LoComposition,Stair protection,10 cm stair risers,Protection on,0,track|distance,0.185939,0.0662216,0.0090969,1.3202343,0.1229888,0.9253171,3.5286271
+T3-001,Go2-RobustWalk,Slope initial contact,"30-degree uphill start, four feet initially in contact",Protection on,0,fall|track|stop,0.1828271,0.230831,0.1379116,0.1380467,0.2068478,0.2554121,-0.1368228
+T3-002,Go2-RobustWalk,Slope initial contact,"30-degree uphill start, four feet initially in contact",Protection on,0,fall|track|stop,0.2084057,0.2044477,0.1503754,0.1505658,0.2426139,0.2374852,-0.1504841
+T3-003,Go2-RobustWalk,Slope initial contact,"30-degree uphill start, four feet initially in contact",Protection on,0,fall|track|distance|stop,1.0346262,0.8688336,0.1462736,0.149125,0.198127,0.2473509,-0.1455486
+T3-004,Go2-RobustWalk,Slope initial contact,"30-degree uphill start, four feet initially in contact",Protection on,0,fall|track|distance|stop,0.693821,0.7317808,0.1512964,0.245423,0.1079386,0.2531532,-0.0808031
+T3-001,RoboGauge 137k,Slope initial contact,"30-degree uphill start, four feet initially in contact",Protection off,0,limit|track|distance|stop,0.1716436,0.0655122,0.0625645,1.6948805,-0.0351233,0.9747218,3.130881
+T3-002,RoboGauge 137k,Slope initial contact,"30-degree uphill start, four feet initially in contact",Protection off,0,limit|track|distance,0.1975347,0.0736625,0.0139297,2.1261751,-0.079184,0.9929255,2.7933798
+T3-003,RoboGauge 137k,Slope initial contact,"30-degree uphill start, four feet initially in contact",Protection off,0,limit|distance,0.1568441,0.0564643,0.0053727,1.4424892,-0.0626765,0.9777316,3.3577542
+T3-004,RoboGauge 137k,Slope initial contact,"30-degree uphill start, four feet initially in contact",Protection off,0,fall|track|distance|stop,0.7587186,0.2063615,0.1085211,0.6770215,0.1891794,0.3502212,-0.1385748
+T3-001,RoboGauge RobotLab v4.2,Slope initial contact,"30-degree uphill start, four feet initially in contact",Protection off,0,track|distance,0.223389,0.0562438,0.0160088,1.7455573,0.0174812,0.9765652,3.2005864
+T3-002,RoboGauge RobotLab v4.2,Slope initial contact,"30-degree uphill start, four feet initially in contact",Protection off,0,limit|track|distance,0.2515596,0.0583393,0.0139086,2.0492565,-0.0485909,0.9769294,2.852133
+T3-003,RoboGauge RobotLab v4.2,Slope initial contact,"30-degree uphill start, four feet initially in contact",Protection off,0,track|distance,0.1908564,0.0545552,0.0023794,1.5960787,0.0437715,0.9739127,3.4169934
+T3-004,RoboGauge RobotLab v4.2,Slope initial contact,"30-degree uphill start, four feet initially in contact",Protection off,0,limit,0.1511127,0.0581816,0.0052582,1.1014391,-0.0408037,0.9906462,3.7922298
+T3-001,LoComposition,Slope initial contact,"30-degree uphill start, four feet initially in contact",Protection off,0,fall|limit|collision|track|distance|stop,0.9612038,0.9712148,0.3994711,1.9486613,-0.0989491,1.0692013,-0.9285189
+T3-002,LoComposition,Slope initial contact,"30-degree uphill start, four feet initially in contact",Protection off,0,fall|limit|collision|track|distance|stop,1.8289436,0.7707002,0.5440378,0.5518611,-0.0377579,0.8658266,-0.4705883
+T3-003,LoComposition,Slope initial contact,"30-degree uphill start, four feet initially in contact",Protection off,0,fall|limit|collision|track|distance|stop,1.3325805,0.8318272,0.7236482,1.1905733,-0.1070214,1.1185568,-0.8162875
+T3-004,LoComposition,Slope initial contact,"30-degree uphill start, four feet initially in contact",Protection off,0,fall|limit|collision|track|distance|stop,1.1116206,0.3403834,0.4455854,0.7612897,-0.0720695,0.7295022,-0.4740978
+T4-001,LoComposition,Terrain-input ablation,10 cm stair risers,Geometric heights,0,limit,0.1391065,0.061527,0.0122067,0.8290371,-0.0223562,0.9916277,3.9736031
+T4-002,LoComposition,Terrain-input ablation,10 cm stair risers,Geometric heights,0,limit,0.1604991,0.0680346,0.0036355,1.1043785,-0.0320326,0.9949689,3.6957278
+T4-003,LoComposition,Terrain-input ablation,10 cm stair risers,Geometric heights,0,limit,0.1160961,0.06029,0.0049749,0.8304272,-0.0365493,0.9820206,4.0968435
+T4-004,LoComposition,Terrain-input ablation,10 cm stair risers,Geometric heights,1,,0.1634937,0.0659342,0.0052185,1.3004431,0.0042785,0.9832464,3.6405945
+T4-005,LoComposition,Terrain-input ablation,10 cm stair risers,Geometric heights,0,limit,0.1305654,0.0567699,0.0032712,0.8026397,-0.0353013,0.988586,4.038088
+T4-006,LoComposition,Terrain-input ablation,10 cm stair risers,Geometric heights,0,limit,0.1306169,0.0586514,0.0065636,0.7603393,-0.0295615,0.9893614,4.0502586
+T4-007,LoComposition,Terrain-input ablation,10 cm stair risers,Geometric heights,0,limit,0.1417387,0.051319,0.0016643,0.97896,-0.0360713,0.9901972,3.828948
+T4-008,LoComposition,Terrain-input ablation,10 cm stair risers,Geometric heights,1,,0.1408379,0.0569532,0.0063546,0.9681505,0.016098,0.9879802,3.8322527
+T4-009,LoComposition,Terrain-input ablation,10 cm stair risers,Geometric heights,0,limit,0.1216872,0.0551738,0.0046063,0.8047699,-0.0372709,0.9874194,4.0441142
+T4-010,LoComposition,Terrain-input ablation,10 cm stair risers,Geometric heights,0,limit,0.1093019,0.0623538,0.0047353,0.833993,-0.0452996,0.9786279,4.206598
+T4-011,LoComposition,Terrain-input ablation,10 cm stair risers,Geometric heights,0,limit,0.1263014,0.0535143,0.0007798,0.7868155,-0.0344762,0.984159,4.0366121
+T4-012,LoComposition,Terrain-input ablation,10 cm stair risers,Geometric heights,1,,0.1643105,0.0695985,0.0037296,1.0972209,0.0037628,0.9796888,3.7060356
+T4-001,LoComposition,Terrain-input ablation,10 cm stair risers,Fixed heights,0,limit|collision|track|distance|stop,0.4441106,0.0921429,0.1100788,3.6470891,-0.0523126,0.9692251,1.1529259
+T4-002,LoComposition,Terrain-input ablation,10 cm stair risers,Fixed heights,0,limit|collision|track|distance,0.4764948,0.1995206,0.0051382,4.4528857,-0.1027623,1.0496802,0.7224888
+T4-003,LoComposition,Terrain-input ablation,10 cm stair risers,Fixed heights,0,fall|limit|collision|track|distance|stop,0.5126736,0.1577425,0.3644509,2.4355944,-0.1282839,1.0641111,0.9007625
+T4-004,LoComposition,Terrain-input ablation,10 cm stair risers,Fixed heights,0,fall|collision|track|distance|stop,0.1944216,0.0584575,0.3581979,0.6390947,0.1687069,0.9511909,1.0013227
+T4-005,LoComposition,Terrain-input ablation,10 cm stair risers,Fixed heights,0,collision|track|distance,0.5004071,0.0342762,0.0026478,3.7975889,0.0619036,0.9742076,1.0025705
+T4-006,LoComposition,Terrain-input ablation,10 cm stair risers,Fixed heights,0,fall|collision|track|distance|stop,0.2820687,0.064379,0.1279019,0.9597368,0.1002651,0.9855705,1.0043803
+T4-007,LoComposition,Terrain-input ablation,10 cm stair risers,Fixed heights,0,fall|limit|collision|track|distance|stop,0.4334294,0.2327163,0.5666257,4.3421585,-0.1196018,1.0246502,0.84823
+T4-008,LoComposition,Terrain-input ablation,10 cm stair risers,Fixed heights,0,collision|track|distance,0.3039027,0.095727,0.0067412,2.5565285,0.0278797,0.909578,2.2454712
+T4-009,LoComposition,Terrain-input ablation,10 cm stair risers,Fixed heights,0,fall|limit|collision|track|distance|stop,0.4657025,0.2396384,0.4097869,4.4207283,-0.1125901,1.3208465,0.8180821
+T4-010,LoComposition,Terrain-input ablation,10 cm stair risers,Fixed heights,0,fall|limit|collision|track|distance|stop,0.4899601,0.2238133,0.6178134,4.5934863,-0.1153896,1.04955,0.7715596
+T4-011,LoComposition,Terrain-input ablation,10 cm stair risers,Fixed heights,0,limit|track|distance|stop,0.4723923,0.1602299,0.0520804,4.3350477,-0.0338097,1.031488,0.749697
+T4-012,LoComposition,Terrain-input ablation,10 cm stair risers,Fixed heights,0,fall|collision|track|distance|stop,0.2178222,0.0718033,0.3906438,0.8364123,0.3651857,0.9403985,0.9597838
