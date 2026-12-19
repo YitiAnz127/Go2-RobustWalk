@@ -1,6 +1,10 @@
 # Go2-RobustWalk
 
-Go2-RobustWalk is a locomotion policy for the Unitree Go2. It follows forward, backward, lateral, and turning commands, with controlled starts and stops on level ground and on the uneven surfaces included in the simulation tests.
+[简体中文](README.zh-CN.md)
+
+## Introduction
+
+Go2-RobustWalk is a locomotion policy for the Unitree Go2. It follows forward, backward, lateral, and turning commands, with an emphasis on accurate velocity tracking and controlled starts and stops. The policy was evaluated in MuJoCo on level and uneven terrain. This repository provides the policy weights, per-trial evaluation records, and comparisons with published Go2 policies. Hardware validation is pending.
 
 ## Downloads
 
