@@ -8,8 +8,8 @@ Go2-RobustWalk 是面向宇树 Go2 的行走控制策略，支持前进、后退
 
 ## 下载与查看
 
-- [Go2 EDU SDK2 部署包](deploy/Go2-EDU-SDK2-v1.0.0.zip?raw=true)
-- [部署包 SHA-256 校验文件](deploy/Go2-EDU-SDK2-v1.0.0.zip.sha256)
+- [Go2 EDU SDK2 部署包 v1.0.1](deploy/Go2-EDU-SDK2-v1.0.1.zip?raw=true)
+- [部署包 SHA-256 校验文件](deploy/Go2-EDU-SDK2-v1.0.1.zip.sha256)
 - [最佳策略权重](best.npz)
 - [实验报告与逐次评估记录](results/README.zh-CN.md)
 
@@ -19,6 +19,8 @@ Go2-RobustWalk 是面向宇树 Go2 的行走控制策略，支持前进、后退
 2. 按[真机测试表](deploy/TESTING.zh-CN.md)先做只读采集，核对独立急停与断链行为，再在有人值守和有支撑的条件下完成 A01 站立。站立通过后再测试行走。
 
 SDK2 回环和五组 MuJoCo 平地测试已通过。上机仍需完成现场验收。
+
+v1.0.1 在只读采集中记录 `motor.lost` 非零值及变化。安装指南说明站立测试的基线处理，测试表包含低层停止和原厂控制恢复流程。
 
 ## 仿真结果
 

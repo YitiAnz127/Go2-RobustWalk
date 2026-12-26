@@ -8,8 +8,8 @@ Go2-RobustWalk is a locomotion policy for the Unitree Go2. It follows forward, b
 
 ## Downloads
 
-- [Go2 EDU SDK2 deployment package](deploy/Go2-EDU-SDK2-v1.0.0.zip?raw=true)
-- [Package SHA-256](deploy/Go2-EDU-SDK2-v1.0.0.zip.sha256)
+- [Go2 EDU SDK2 deployment package v1.0.1](deploy/Go2-EDU-SDK2-v1.0.1.zip?raw=true)
+- [Package SHA-256](deploy/Go2-EDU-SDK2-v1.0.1.zip.sha256)
 - [Best policy weights](best.npz)
 - [Evaluation results and trial data](results/README.md)
 
@@ -19,6 +19,8 @@ Go2-RobustWalk is a locomotion policy for the Unitree Go2. It follows forward, b
 2. Complete the [hardware test checklist](deploy/TESTING.md). Start with read-only telemetry, verify independent stopping and behavior on link loss, then run the attended A01 standing test with support before trying the walking plans.
 
 SDK2 loopback tests and five MuJoCo flat-ground plans passed. Running the package on a physical Go2 EDU still requires the on-site checks above.
+
+Version 1.0.1 records nonzero `motor.lost` values and their changes in the read-only monitor. See the installation guide for standing-test baseline handling and the checklist for stopping and restoring vendor control.
 
 ## Results at a glance
 

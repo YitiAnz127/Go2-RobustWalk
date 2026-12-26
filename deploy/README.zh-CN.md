@@ -11,11 +11,12 @@
 ```bash
 sudo apt-get update
 sudo apt-get install -y build-essential cmake curl python3-dev python3-venv iproute2 unzip
-unzip Go2-EDU-SDK2-v1.0.0.zip
+unzip Go2-EDU-SDK2-v1.0.1.zip
 cd go2edu-sdk2
 sha256sum -c MANIFEST.sha256
 bash install.sh
 source .venv/go2edu-env.sh
+.venv/bin/python -m go2edu --version
 .venv/bin/python -m go2edu verify
 ```
 
@@ -33,6 +34,14 @@ mkdir -p logs
 
 `monitor` 只订阅 `rt/lowstate`。核对驱动连续更新的 `tick`、关节及 IMU 数值。顺序为 FR、FL、RR、RL，每条腿为 hip、thigh、calf。角度为 rad，角速度为 rad/s。机身坐标为前 (+x)、左 (+y)、上 (+z)。正立时 `up` 应接近 `[0,0,1]`。在安全支撑下核对每条腿的通道、方向以及小幅机身俯仰和横滚时的 IMU 方向。用原厂模式完成同场地对照和独立停止手段的验证。[宇树 Go2 低层示例](https://github.com/unitreerobotics/unitree_sdk2_python/blob/814556d15970dd2ecf1c9984e845ca02ab07e206/example/go2/low_level/go2_stand_example.py) · [Go2 EDU 接线参考](https://docs.westonrobot.com/robot/quadruped/go2/)
 
+日志中的 `motor_lost` 是 12 个关节的原始值，`motor_lost_revision` 按收到的递进帧累计变化次数。初始值非零、或观测中出现变化时，只读采集会继续记录。宇树 SDK 将该字段定义为 `uint32`，公开定义未说明所有固件的累加和清零规则。常数非零要结合固件、状态更新和现场诊断判断，出现变化时先检查对应关节链路。[宇树 Go2 MotorState 定义](https://github.com/unitreerobotics/unitree_sdk2_python/blob/814556d15970dd2ecf1c9984e845ca02ab07e206/unitree_sdk2py/idl/unitree_go/msg/dds_/_MotorState_.py)
+
+```bash
+.venv/bin/python -m go2edu mode --interface "$NIC"
+```
+
+`mode` 只查询运动服务。进入低层前保存当前原厂模式的 `name`，用于测试后的恢复。
+
 可以对采集文件做无网络回放。日志首帧需要接近站立姿态，回放只重算策略和关节命令。实机日志以约 50 Hz 采样，回放结果用于检查状态可用性和指令范围，不能逐帧还原 500 Hz 执行记录。
 
 ```bash
@@ -43,16 +52,24 @@ mkdir -p logs
 
 现场先过 [真机测试与放行表](TESTING.zh-CN.md)。由熟悉该台 Go2 EDU 的队员按宇树流程切换到可进行低层测试的状态，清除同网内的其他低层控制器，并实测该模式下独立于部署主机的急停或接管。急停、关节映射、IMU 或启动姿态有任何一项没通过，停在只读阶段。
 
-第一次只跑 A01。按测试表将机身置于有支撑的近站姿，场边专人负责停止。程序会查询原厂运动服务状态，确认 SDK 返回成功且当前模式名为空。它会在用户输入 `ARM GO2 EDU` 后再次查询，并检查站立姿态与连续转动的状态计数。各次使用不同的日志路径。
+第一次只跑 A01。按测试表将机身置于有支撑的近站姿，场边专人负责停止。程序要求运动服务查询成功且模式名为空，确认前后各检查至少 2 秒的有效站姿遥测和稳定的 `motor.lost`。默认基线是 12 个零。各次使用不同日志路径。
 
 ```bash
 .venv/bin/python -m go2edu live --interface "$NIC" \
   --plan plans/a01-stand.json --log logs/a01-01.jsonl
 ```
 
+如需检查具有稳定非零值的设备，先在拟使用的低层状态下只读采集，确认每项现场停止条件、状态持续更新且数值稳定。只有有支撑的 A01 零速方案可以用 `--motor-lost-baseline` 显式确认本次开机的 12 个原始值，按日志顺序用英文逗号分隔。重启或改变模式后重新采集。基线不匹配时禁止启动，发令后任一关节值上升、下降或回绕都会停止本次运行。CRC、状态超时、倾角及关节检查同时生效。
+
+```bash
+read -r -p '输入本次采集的 12 个 motor_lost 值，以英文逗号分隔: ' BASELINE
+.venv/bin/python -m go2edu live --interface "$NIC" --plan plans/a01-stand.json \
+  --motor-lost-baseline "$BASELINE" --log logs/a01-baseline-01.jsonl
+```
+
 通过 A01 后，按 A02 直行停走、A03 横移、A04 原地转向、A05 后退的顺序测试。初测指令范围为纵向 ±0.30 m/s、横向 ±0.15 m/s 和偏航 ±0.35 rad/s。每段开始前现场确认支撑、人员和网线的布置。运行流程为 2 秒站姿过渡、2 秒零速预热、脚本动作、2 秒零速收尾，随后短时发送阻尼。程序退出前后都应由现场人员托稳及按宇树流程恢复原厂控制。
 
-按 Ctrl+C 或收到 SIGTERM 时程序尝试结束运动并短时发阻尼。状态超过 35 ms、机身倾角超过 30°、关节越限或执行周期超时也会退出。阻尼是经过有线链路发送的低层控制命令，可能导致机身下沉。拔线、掉电或主机卡死后，状态和阻尼命令都可能无法传输。现场独立停止手段必须在对应固件和低层模式下先通过验证。
+按 Ctrl+C 或收到 SIGTERM 时程序结束运动指令，有过运动命令写入尝试时会短时发阻尼。状态超过 35 ms、机身倾角超过 30°、关节越限或执行周期超时也会退出。阻尼依赖有线链路，可能导致机身下沉。Go2 EDU 手册说明底层开发时遥控器命令失效；`L2+B` 属于原厂模式的软停止。低层测试前应按[测试表中的停止和恢复流程](TESTING.zh-CN.md#停止与恢复原厂控制)核实独立停止手段和断链行为。[宇树 Go2 EDU 用户手册](https://static1.squarespace.com/static/5e76e0c52a318c0c1a850442/t/6670b6185e6f531946071db4/1718662712134/GO2%2BEdu%2BUser%2BManual.pdf#page=41)
 
 ## 4. 文件和控制链路
 
