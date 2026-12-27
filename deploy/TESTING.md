@@ -9,11 +9,12 @@ Use one Go2 EDU on dry, level ground without a payload. Assign a separate operat
 | Stage | Pass condition |
 | --- | --- |
 | Installation | Record the robot model and firmware, Linux version and architecture, SDK2 self-test output, and weight SHA-256. |
-| Read-only check | The state tick advances in both vendor and intended low-level modes. Verify all 12 joint channels, signs, units, IMU orientation, and `motor_lost` values and changes. |
+| Read-only check | Verify all 12 joint feedback channels, signs, units, and IMU orientation in both vendor and intended low-level modes. Compare the raw capture with vendor diagnostics. Stay read-only if any joint feedback remains in doubt. |
 | Independent stop | With suitable support, verify stop or takeover in the intended low-level mode, firmware behavior on host link loss, and the vendor recovery procedure. The logged damping write count reports DDS writes. |
+| Software preflight | Run `preflight` for the intended plan to verify the policy, motion service, starting pose and telemetry baseline without publishing motor commands. |
 | Supported test | Run the first A01 while the robot is supported under the on-site procedure. Check joint directions, motion range, and what happens when control ends. Stop and retain the log after any unexpected movement. |
 | Weight-bearing stand | Pass A01 three times without body contact with the ground, rapid slip, sustained oscillation, abnormal joint motion, or operator intervention. |
-| Flat-ground walking | Run A02–A05 in order, three times each. Record an interruption or failure and review the previous stage before resuming. |
+| Flat-ground walking | Run A02–A05 in order, three times each, after passing A01 and observing all 12 `motor.lost` values at zero. The explicit nonzero baseline is limited to supported A01. Record an interruption or failure and review the previous stage before resuming. |
 
 The nominal joint angles for FR, FL, RR, and RL are `[-0.06, 0.80, -1.52]`, `[0.06, 0.80, -1.52]`, `[-0.06, 0.83, -1.52]`, and `[0.06, 0.83, -1.52]` rad. The software checks that the initial angles are within 0.24 rad of the reference, each joint speed is at most 0.8 rad/s, and body tilt is at most 12°. Use suitable support to obtain this starting pose and keep hands clear of powered joints.
 

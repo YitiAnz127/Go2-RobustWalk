@@ -8,19 +8,19 @@ Go2-RobustWalk is a locomotion policy for the Unitree Go2. It follows forward, b
 
 ## Downloads
 
-- [Go2 EDU SDK2 deployment package v1.0.1](deploy/Go2-EDU-SDK2-v1.0.1.zip?raw=true)
-- [Package SHA-256](deploy/Go2-EDU-SDK2-v1.0.1.zip.sha256)
+- [Go2 EDU SDK2 deployment package v1.0.2](deploy/Go2-EDU-SDK2-v1.0.2.zip?raw=true)
+- [Package SHA-256](deploy/Go2-EDU-SDK2-v1.0.2.zip.sha256)
 - [Best policy weights](best.npz)
 - [Evaluation results and trial data](results/README.md)
 
 ## Install and test on Go2 EDU
 
 1. Follow the [installation guide](deploy/README.md) on an Ubuntu computer with a direct Ethernet connection to the Go2 EDU. The ZIP includes the policy, joint protection, installation script, read-only telemetry, offline replay, and five low-speed test plans.
-2. Complete the [hardware test checklist](deploy/TESTING.md). Start with read-only telemetry, verify independent stopping and behavior on link loss, then run the attended A01 standing test with support before trying the walking plans.
+2. Complete the [hardware test checklist](deploy/TESTING.md). Confirm all 12 joint channels using read-only telemetry, verify independent stopping and behavior on link loss, and run read-only `preflight` before supported A01. A02–A05 require a zero `motor.lost` baseline on all 12 joints.
 
 SDK2 loopback tests and five MuJoCo flat-ground plans passed. Running the package on a physical Go2 EDU still requires the on-site checks above.
 
-Version 1.0.1 records nonzero `motor.lost` values and their changes in the read-only monitor. See the installation guide for standing-test baseline handling and the checklist for stopping and restoring vendor control.
+Version 1.0.2 preserves abnormal joint feedback in read-only logs, labels both joint numbers and SDK slots, and checks the latest usable state again before each active command.
 
 ## Results at a glance
 

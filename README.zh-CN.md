@@ -8,19 +8,19 @@ Go2-RobustWalk 是面向宇树 Go2 的行走控制策略，支持前进、后退
 
 ## 下载与查看
 
-- [Go2 EDU SDK2 部署包 v1.0.1](deploy/Go2-EDU-SDK2-v1.0.1.zip?raw=true)
-- [部署包 SHA-256 校验文件](deploy/Go2-EDU-SDK2-v1.0.1.zip.sha256)
+- [Go2 EDU SDK2 部署包 v1.0.2](deploy/Go2-EDU-SDK2-v1.0.2.zip?raw=true)
+- [部署包 SHA-256 校验文件](deploy/Go2-EDU-SDK2-v1.0.2.zip.sha256)
 - [最佳策略权重](best.npz)
 - [实验报告与逐次评估记录](results/README.zh-CN.md)
 
 ## Go2 EDU 安装与真机测试
 
 1. 在与 Go2 EDU 网线直连的 Ubuntu 电脑上，按[安装指南](deploy/README.zh-CN.md)解压并自检。包内包含最佳权重、关节保护、安装脚本、只读采集、离线回放和五组低速测试脚本。
-2. 按[真机测试表](deploy/TESTING.zh-CN.md)先做只读采集，核对独立急停与断链行为，再在有人值守和有支撑的条件下完成 A01 站立。站立通过后再测试行走。
+2. 按[真机测试表](deploy/TESTING.zh-CN.md)先用只读采集核对 12 个关节，验证独立急停和断链行为，运行只读预检后再做有支撑的 A01 站立。A02–A05 还要求 12 个 `motor.lost` 值均为零。
 
 SDK2 回环和五组 MuJoCo 平地测试已通过。上机仍需完成现场验收。
 
-v1.0.1 在只读采集中记录 `motor.lost` 非零值及变化。安装指南说明站立测试的基线处理，测试表包含低层停止和原厂控制恢复流程。
+v1.0.2 在只读日志中保留异常轴数据，同时标注关节编号与 SDK 槽位。低层发令前会复查最近收到的反馈。
 
 ## 仿真结果
 
